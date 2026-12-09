@@ -2,20 +2,21 @@
 # This file is distributed under the same license as the peruse package.
 # SPDX-FileCopyrightText: 2018-2019, 2021 Burkhard Lück <lueck@hube-lueck.de>
 # SPDX-FileCopyrightText: 2022 Frederik Schwarzer <schwarzer@kde.org>
+# SPDX-FileCopyrightText: 2026 Philipp Kiemle <l10n.daphipz@fastmail.de>
 msgid ""
 msgstr ""
 "Project-Id-Version: peruse\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:50+0000\n"
-"PO-Revision-Date: 2022-02-26 03:11+0100\n"
-"Last-Translator: Frederik Schwarzer <schwarzer@kde.org>\n"
+"PO-Revision-Date: 2026-12-04 20:52+0100\n"
+"Last-Translator: Philipp Kiemle <l10n.daphipz@fastmail.de>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 21.08.0\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -28,21 +29,19 @@ msgid "Your emails"
 msgstr "kde-i18n-de@kde.org"
 
 #: app/main.cpp:48
-#, fuzzy, kde-format
-#| msgctxt "application title for the sidebar"
-#| msgid "Peruse Creator"
+#, kde-format
 msgid "Peruse Reader"
-msgstr "Peruse Creator"
+msgstr "Peruse Reader"
 
 #: app/main.cpp:50
 #, kde-format
 msgid "Comic Book Reader by KDE"
-msgstr "Anzeigeprogramm für Comic-Book von KDE"
+msgstr "Anzeigeprogramm für Comicbücher von KDE"
 
 #: app/main.cpp:52 creator/main.cpp:48
 #, kde-format
 msgid "© 2016-2021 KDE"
-msgstr "© 2016-2021 KDE"
+msgstr "© 2016–2021 KDE"
 
 #: app/main.cpp:53 creator/main.cpp:49
 #, kde-format
@@ -66,9 +65,7 @@ msgid "Go Full Screen"
 msgstr "Zum Vollbildmodus wechseln"
 
 #: app/qml/Book.qml:182
-#, fuzzy, kde-format
-#| msgctxt "Exit full sceen mode on a touch based device"
-#| msgid "Exit Full Screen"
+#, kde-format
 msgctxt "Exit full screen mode on a touch based device"
 msgid "Exit Full Screen"
 msgstr "Vollbildmodus beenden"
@@ -141,9 +138,7 @@ msgid "Go Full Screen"
 msgstr "Zum Vollbildmodus wechseln"
 
 #: app/qml/Book.qml:268
-#, fuzzy, kde-format
-#| msgctxt "Exit full sceen mode on a touch based device"
-#| msgid "Exit Full Screen"
+#, kde-format
 msgctxt "Exit full screen mode on a non-touch based device"
 msgid "Exit Full Screen"
 msgstr "Vollbildmodus beenden"
@@ -177,36 +172,28 @@ msgid ""
 msgstr ""
 
 #: app/qml/BookInfoPage.qml:43
-#, fuzzy, kde-format
-#| msgctxt "Label for authors"
-#| msgid "Author(s)"
+#, kde-format
 msgctxt "@label"
 msgid "Author(s):"
-msgstr "Autor(en)"
+msgstr "Autor(en):"
 
 #: app/qml/BookInfoPage.qml:44 app/qml/BookInfoPage.qml:51
-#, fuzzy, kde-format
-#| msgctxt "used for the author data in book lists if author is empty"
-#| msgid "(unknown)"
+#, kde-format
 msgctxt "@info:placeholder"
 msgid "Unknown"
-msgstr "(unbekannt)"
+msgstr "Unbekannt"
 
 #: app/qml/BookInfoPage.qml:50
-#, fuzzy, kde-format
-#| msgctxt "Label for the publisher field"
-#| msgid "Publisher:"
+#, kde-format
 msgctxt "@label"
 msgid "Publisher:"
 msgstr "Herausgeber:"
 
 #: app/qml/BookInfoPage.qml:57
-#, fuzzy, kde-format
-#| msgctxt "label text for the edit field for the default annotation"
-#| msgid "Annotation"
+#, kde-format
 msgctxt "@label"
 msgid "Location:"
-msgstr "Anmerkung"
+msgstr "Ort:"
 
 #: app/qml/BookInfoPage.qml:63
 #, kde-format
@@ -215,12 +202,10 @@ msgid "File Metadata"
 msgstr ""
 
 #: app/qml/BookInfoPage.qml:70
-#, fuzzy, kde-format
-#| msgctxt "label for rating widget"
-#| msgid "Rating"
+#, kde-format
 msgctxt "@label"
 msgid "Rating:"
-msgstr "Bewertung"
+msgstr "Bewertung:"
 
 #: app/qml/BookInfoPage.qml:92
 #, kde-format
@@ -228,12 +213,10 @@ msgid "Set rating to %1"
 msgstr ""
 
 #: app/qml/BookInfoPage.qml:123
-#, fuzzy, kde-format
-#| msgctxt "label for tags field"
-#| msgid "Tags"
+#, kde-format
 msgctxt "@label"
 msgid "Tags:"
-msgstr "Stichwörter"
+msgstr "Stichwörter:"
 
 #: app/qml/BookInfoPage.qml:125 app/qml/listcomponents/BookTile.qml:291
 #, kde-format
@@ -275,22 +258,16 @@ msgid "Tap and type to search"
 msgstr ""
 
 #: app/qml/Bookshelf.qml:155
-#, fuzzy, kde-format
-#| msgctxt "label for a button which activates an external link"
-#| msgid "Open Link"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Open"
-msgstr "Verknüpfung öffnen"
+msgstr "Öffnen"
 
 #: app/qml/Bookshelf.qml:163
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "Opens a sheet which lets the user change the name and language of the "
-#| "reference"
-#| msgid "Edit Details..."
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Details"
-msgstr "Detail bearbeiten ..."
+msgstr "Details"
 
 #: app/qml/CategoryPage.qml:65
 #, kde-format
@@ -400,12 +377,10 @@ msgid ", %1"
 msgstr ", %1"
 
 #: app/qml/listcomponents/BookTileTall.qml:138
-#, fuzzy, kde-format
-#| msgctxt "Author name used when there are no known authors for a book"
-#| msgid "by an unknown author"
+#, kde-format
 msgctxt "Author name used when there are no known authors for a book"
 msgid "Unknown author"
-msgstr "von einem unbekannten Autor"
+msgstr "Unbekannter Autor"
 
 #: app/qml/listcomponents/CategoryTile.qml:40
 #, kde-format
@@ -445,9 +420,7 @@ msgid "Comic Book Reader"
 msgstr "Anzeigeprogramm für Comic-Book"
 
 #: app/qml/PeruseMain.qml:153
-#, fuzzy, kde-format
-#| msgctxt "application title for the sidebar"
-#| msgid "Peruse"
+#, kde-format
 msgid "Peruse"
 msgstr "Peruse"
 
@@ -474,54 +447,42 @@ msgctxt ""
 "Open a book from somewhere on disk (uses the open dialog, or a drilldown on "
 "touch devices)"
 msgid "Open Other..."
-msgstr "Weitere öffnen ..."
+msgstr "Weitere öffnen …"
 
 #: app/qml/PeruseMain.qml:227
-#, fuzzy, kde-format
-#| msgctxt "Switch to the listing page showing items grouped by title"
-#| msgid "Group by Title"
+#, kde-format
 msgctxt ""
 "Heading for switching to listing page showing items grouped by some "
 "properties"
 msgid "Group By"
-msgstr "Nach Titel gruppieren"
+msgstr "Gruppieren nach"
 
 #: app/qml/PeruseMain.qml:230
-#, fuzzy, kde-format
-#| msgctxt "label text for the edit field for the book title"
-#| msgid "Title"
+#, kde-format
 msgctxt "Switch to the listing page showing items grouped by title"
 msgid "Title"
 msgstr "Titel"
 
 #: app/qml/PeruseMain.qml:236
-#, fuzzy, kde-format
-#| msgctxt "Label for the author field"
-#| msgid "Author:"
+#, kde-format
 msgctxt "Switch to the listing page showing items grouped by author"
 msgid "Author"
-msgstr "Autor:"
+msgstr "Autor"
 
 #: app/qml/PeruseMain.qml:242
-#, fuzzy, kde-format
-#| msgctxt "Label for the series field"
-#| msgid "Series:"
+#, kde-format
 msgctxt "Switch to the listing page showing items grouped by series"
 msgid "Series"
-msgstr "Reihe:"
+msgstr "Reihe"
 
 #: app/qml/PeruseMain.qml:248
-#, fuzzy, kde-format
-#| msgctxt "Label for publisher"
-#| msgid "Publisher"
+#, kde-format
 msgctxt "Switch to the listing page showing items grouped by publisher"
 msgid "Publisher"
 msgstr "Herausgeber"
 
 #: app/qml/PeruseMain.qml:254
-#, fuzzy, kde-format
-#| msgctxt "label text for the edit field for the keyword list"
-#| msgid "Keywords"
+#, kde-format
 msgctxt ""
 "Switch to the listing page showing items grouped by keywords, characters or "
 "genres"
@@ -529,10 +490,7 @@ msgid "Keywords"
 msgstr "Schlüsselwörter"
 
 #: app/qml/PeruseMain.qml:260
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "label text for the edit field for the file system location for the book"
-#| msgid "Folder"
+#, kde-format
 msgctxt ""
 "Switch to the listing page showing items grouped by their filesystem folder"
 msgid "Folder"
@@ -542,7 +500,7 @@ msgstr "Ordner"
 #, kde-format
 msgctxt "shown with a throbber when searching for books on the device"
 msgid "Please wait while we find your books..."
-msgstr "Bitte warten Sie, während die Bücher gesucht werden ..."
+msgstr "Bitte warten Sie, während Ihre Bücher gesucht werden …"
 
 #: app/qml/PeruseMain.qml:286 creator/qml/Main.qml:246
 #, kde-format
@@ -570,12 +528,10 @@ msgid "No series found"
 msgstr ""
 
 #: app/qml/PeruseMain.qml:350
-#, fuzzy, kde-format
-#| msgctxt "Label for the series field"
-#| msgid "Series:"
+#, kde-format
 msgctxt "@title"
 msgid "Series"
-msgstr "Reihe:"
+msgstr "Reihe"
 
 #: app/qml/PeruseMain.qml:360
 #, kde-format
@@ -584,12 +540,10 @@ msgid "No authors found"
 msgstr ""
 
 #: app/qml/PeruseMain.qml:362
-#, fuzzy, kde-format
-#| msgctxt "Label for the author field"
-#| msgid "Author:"
+#, kde-format
 msgctxt "@title"
 msgid "Authors"
-msgstr "Autor:"
+msgstr "Autoren"
 
 #: app/qml/PeruseMain.qml:372
 #, kde-format
@@ -598,9 +552,7 @@ msgid "No publishers found"
 msgstr ""
 
 #: app/qml/PeruseMain.qml:374
-#, fuzzy, kde-format
-#| msgctxt "Label for publisher"
-#| msgid "Publisher"
+#, kde-format
 msgctxt "@title"
 msgid "Publishers"
 msgstr "Herausgeber"
@@ -629,9 +581,7 @@ msgid "Add folder"
 msgstr "Ordner hinzufügen"
 
 #: app/qml/Settings.qml:83
-#, fuzzy, kde-format
-#| msgctxt "remove the search folder from the list"
-#| msgid "Delete"
+#, kde-format
 msgctxt "@action:button"
 msgid "Delete"
 msgstr "Löschen"
@@ -803,12 +753,10 @@ msgid "Add Page Area"
 msgstr "Seitenbereich hinzufügen"
 
 #: creator/qml/AddPageArea.qml:85
-#, fuzzy, kde-format
-#| msgctxt "Accept button which will create a new book"
-#| msgid "Create Book"
+#, kde-format
 msgctxt "Button which creates a new frame, and closes the dialog"
 msgid "Create Frame"
-msgstr "Buch erstellen"
+msgstr "Rahmen erstellen"
 
 #: creator/qml/AddPageArea.qml:99
 #, kde-format
@@ -817,17 +765,13 @@ msgid "Create Textarea"
 msgstr "Textbereich erstellen"
 
 #: creator/qml/AddPageArea.qml:113
-#, fuzzy, kde-format
-#| msgctxt "Accept button which will create a new book"
-#| msgid "Create Book"
+#, kde-format
 msgctxt "Button which creates a new jump, and closes the dialog"
 msgid "Create Jump"
-msgstr "Buch erstellen"
+msgstr "Sprung erstellen"
 
 #: creator/qml/AddPageSheet.qml:43
-#, fuzzy, kde-format
-#| msgctxt "adds a new page at the end of the book"
-#| msgid "Add Page"
+#, kde-format
 msgctxt "@title"
 msgid "Add Page"
 msgstr "Seite hinzufügen"
@@ -1016,7 +960,7 @@ msgstr "Eingebetteten Daten"
 #, kde-format
 msgctxt "Lets the user pick a file to append as a binary item"
 msgid "Add File..."
-msgstr "Datei hinzufügen ..."
+msgstr "Datei hinzufügen …"
 
 #: creator/qml/BookBinaries.qml:52 creator/qml/BookBinaryEditor.qml:97
 #, kde-format
@@ -1076,14 +1020,10 @@ msgid "Content type: %1"
 msgstr ""
 
 #: creator/qml/BookBinaryEditor.qml:46
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "causes a dialog to show in which the user can edit the meta information "
-#| "for the entire book"
-#| msgid "Edit Metainfo"
+#, kde-format
 msgctxt "title text for a sheet which lets the user edit a binary entry"
 msgid "Edit Binary"
-msgstr "Metainfo bearbeiten"
+msgstr "Binäreintrag bearbeiten"
 
 #: creator/qml/BookBinaryEditor.qml:52
 #, kde-format
@@ -1145,7 +1085,7 @@ msgctxt ""
 "Label for the button in the binary editor sheet which lets the user replace "
 "the data contained in the current instance"
 msgid "Import Data..."
-msgstr "Daten importieren ..."
+msgstr "Daten importieren …"
 
 #: creator/qml/BookBinaryEditor.qml:106
 #, kde-format
@@ -1197,25 +1137,19 @@ msgid "Edit Meta Information"
 msgstr "Informationen bearbeiten"
 
 #: creator/qml/BookMetainfoPage.qml:49
-#, fuzzy, kde-format
-#| msgctxt "label text for the edit field for the book title"
-#| msgid "Title"
+#, kde-format
 msgctxt "@label:textfield"
 msgid "Title"
 msgstr "Titel"
 
 #: creator/qml/BookMetainfoPage.qml:62
-#, fuzzy, kde-format
-#| msgctxt "label text for the edit field for the default annotation"
-#| msgid "Annotation"
+#, kde-format
 msgctxt "@label:textfield"
 msgid "Annotation"
 msgstr "Anmerkung"
 
 #: creator/qml/BookMetainfoPage.qml:75
-#, fuzzy, kde-format
-#| msgctxt "label text for the edit field for the keyword list"
-#| msgid "Keywords"
+#, kde-format
 msgctxt "@label:textfield"
 msgid "Keywords"
 msgstr "Schlüsselwörter"
@@ -1235,12 +1169,10 @@ msgid "Document Version:"
 msgstr "Dokumentversion:"
 
 #: creator/qml/BookMetainfoPage.qml:120
-#, fuzzy, kde-format
-#| msgctxt "Label for the author field"
-#| msgid "Author:"
+#, kde-format
 msgctxt "@title:group"
 msgid "Authors"
-msgstr "Autor:"
+msgstr "Autoren"
 
 #: creator/qml/BookMetainfoPage.qml:132 creator/qml/BookMetainfoPage.qml:842
 #, kde-format
@@ -1249,9 +1181,7 @@ msgid "(unnamed)"
 msgstr "(unbenannt)"
 
 #: creator/qml/BookMetainfoPage.qml:139
-#, fuzzy, kde-format
-#| msgctxt "title text for the edit author sheet"
-#| msgid "Edit Author"
+#, kde-format
 msgctxt "@action:button"
 msgid "Edit author"
 msgstr "Autor bearbeiten"
@@ -1263,12 +1193,10 @@ msgid "Remove author"
 msgstr ""
 
 #: creator/qml/BookMetainfoPage.qml:176 creator/qml/BookMetainfoPage.qml:880
-#, fuzzy, kde-format
-#| msgctxt "placeholder text for the add new author text entry"
-#| msgid "Write to add new author (nickname)"
+#, kde-format
 msgctxt "@label:textfield"
 msgid "New author (nickname)"
-msgstr "Fügen Sie einen neuen Autor (Spitzname) hinzu"
+msgstr "Neuer Autor (Spitzname)"
 
 #: creator/qml/BookMetainfoPage.qml:189
 #, kde-format
@@ -1277,12 +1205,10 @@ msgid "Add new author"
 msgstr ""
 
 #: creator/qml/BookMetainfoPage.qml:197
-#, fuzzy, kde-format
-#| msgctxt "label text for the edit field for the genre list"
-#| msgid "Genres"
+#, kde-format
 msgctxt "@title:group"
 msgid "Genres"
-msgstr "Genre"
+msgstr "Genres"
 
 #: creator/qml/BookMetainfoPage.qml:223
 #, kde-format
@@ -1321,38 +1247,28 @@ msgid "Volume:"
 msgstr "Band:"
 
 #: creator/qml/BookMetainfoPage.qml:462
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "Action which when triggered adds a new reference to the book and opens "
-#| "the reference editor"
-#| msgid "New Reference"
+#, kde-format
 msgctxt "@label:textfield"
 msgid "New serie"
-msgstr "Neue Referenz"
+msgstr "Neue Reihe"
 
 #: creator/qml/BookMetainfoPage.qml:481
-#, fuzzy, kde-format
-#| msgctxt "label text for the edit field for the database reference list"
-#| msgid "Database References"
+#, kde-format
 msgctxt "@title:group"
 msgid "Database References"
 msgstr "Datenbank-Referenzen"
 
 #: creator/qml/BookMetainfoPage.qml:507 creator/qml/BookMetainfoPage.qml:595
-#, fuzzy, kde-format
-#| msgctxt "title text for the references page"
-#| msgid "References"
+#, kde-format
 msgctxt "@label:textfield"
 msgid "Reference:"
-msgstr "Referenzen"
+msgstr "Referenz:"
 
 #: creator/qml/BookMetainfoPage.qml:533 creator/qml/BookMetainfoPage.qml:609
-#, fuzzy, kde-format
-#| msgctxt "label text for the edit field for the database reference list"
-#| msgid "Database References"
+#, kde-format
 msgctxt "@label:textfield"
 msgid "Database name:"
-msgstr "Datenbank-Referenzen"
+msgstr "Name der Datenbank:"
 
 #: creator/qml/BookMetainfoPage.qml:550
 #, fuzzy, kde-format
@@ -1389,20 +1305,16 @@ msgid "Review title"
 msgstr ""
 
 #: creator/qml/BookMetainfoPage.qml:733
-#, fuzzy, kde-format
-#| msgctxt "Label for the link destination input field"
-#| msgid "Destination"
+#, kde-format
 msgctxt "@label:textfield"
 msgid "Description"
-msgstr "Ziel"
+msgstr "Beschreibung"
 
 #: creator/qml/BookMetainfoPage.qml:754
-#, fuzzy, kde-format
-#| msgctxt "Label for publisher"
-#| msgid "Publisher"
+#, kde-format
 msgctxt "@title:group"
 msgid "Publisher Info"
-msgstr "Herausgeber"
+msgstr "Herausgeber-Info"
 
 #: creator/qml/BookMetainfoPage.qml:760
 #, kde-format
@@ -1441,36 +1353,28 @@ msgid "License:"
 msgstr "Lizenz:"
 
 #: creator/qml/BookMetainfoPage.qml:830
-#, fuzzy, kde-format
-#| msgctxt "label text for the form for the document info list"
-#| msgid "Document Authors"
+#, kde-format
 msgctxt "@title:group"
 msgid "Document Authors"
-msgstr "Dokumentautor"
+msgstr "Dokumentautoren"
 
 #: creator/qml/BookMetainfoPage.qml:900
-#, fuzzy, kde-format
-#| msgctxt "label text for the form for the sources list"
-#| msgid "Document Sources"
+#, kde-format
 msgctxt "@title:group"
 msgid "Document Sources"
 msgstr "Dokumentquellen"
 
 #: creator/qml/BookMetainfoPage.qml:941
-#, fuzzy, kde-format
-#| msgctxt "label text for the form for the sources list"
-#| msgid "Document Sources"
+#, kde-format
 msgctxt "@label:textfield"
 msgid "New document source"
-msgstr "Dokumentquellen"
+msgstr "Neue Dokumentquelle"
 
 #: creator/qml/BookMetainfoPage.qml:960
-#, fuzzy, kde-format
-#| msgctxt "label text for the form for the document info list"
-#| msgid "Document Authors"
+#, kde-format
 msgctxt "@title:group"
 msgid "Document History"
-msgstr "Dokumentautor"
+msgstr "Dokumentverlauf"
 
 #: creator/qml/BookMetainfoPage.qml:1001
 #, kde-format
@@ -1549,7 +1453,7 @@ msgctxt ""
 "Opens a sheet which lets the user change the name and language of the "
 "reference"
 msgid "Edit Details..."
-msgstr "Detail bearbeiten ..."
+msgstr "Details bearbeiten …"
 
 #: creator/qml/BookReferenceEditor.qml:72
 #, kde-format
@@ -1586,18 +1490,14 @@ msgid "Edit Reference Details"
 msgstr "Datenbank-Referenzen"
 
 #: creator/qml/BookReferenceEditor.qml:107
-#, fuzzy, kde-format
-#| msgctxt "Label for the reference identifier input field"
-#| msgid "Unique Identifier"
+#, kde-format
 msgctxt "@label:textfield"
 msgid "Unique identifier"
 msgstr "Eindeutiger Bezeichner"
 
 #: creator/qml/BookReferenceEditor.qml:112
 #: creator/qml/metainfoeditors/AuthorEntryEditor.qml:109
-#, fuzzy, kde-format
-#| msgctxt "Label for the reference language input field"
-#| msgid "Language"
+#, kde-format
 msgctxt "@label:textfield"
 msgid "Language"
 msgstr "Sprache"
@@ -1654,12 +1554,10 @@ msgstr "Stilvorlage"
 #, kde-format
 msgctxt "Creates a new, empty stylesheet entry and lets the user edit it"
 msgid "Add Style..."
-msgstr "Stil hinzufügen ..."
+msgstr "Stil hinzufügen …"
 
 #: creator/qml/BookStylesheet.qml:84
-#, fuzzy, kde-format
-#| msgctxt "title text for a sheet which lets the user edit a binary entry"
-#| msgid "Edit Style"
+#, kde-format
 msgctxt "@title:dialog"
 msgid "Edit Style"
 msgstr "Stil bearbeiten"
@@ -1772,12 +1670,10 @@ msgid "Folder"
 msgstr "Ordner"
 
 #: creator/qml/CreateNewBook.qml:99
-#, fuzzy, kde-format
-#| msgctxt "@title:window dialogue used to add a new search folder"
-#| msgid "Select a Folder"
+#, kde-format
 msgctxt "@action:button"
 msgid "Select Folder"
-msgstr "Wählen Sie einen Ordner"
+msgstr "Ordner auswählen"
 
 #: creator/qml/CreateNewBook.qml:111
 #, kde-format
@@ -1804,12 +1700,10 @@ msgid "Missing cover image"
 msgstr ""
 
 #: creator/qml/CreateNewBook.qml:160
-#, fuzzy, kde-format
-#| msgctxt "@title:window Dialogue used to add a new search folder"
-#| msgid "Select a folder"
+#, kde-format
 msgctxt "@action:button"
 msgid "Select image"
-msgstr "Wählen Sie einen Ordner"
+msgstr "Bild auswählen"
 
 #: creator/qml/CreateNewBook.qml:184
 #, kde-format
@@ -1961,7 +1855,7 @@ msgstr ""
 #, kde-format
 msgctxt "Create a book"
 msgid "Create a New Book..."
-msgstr "Ein neues Buch erstellen ..."
+msgstr "Ein neues Buch erstellen …"
 
 #: creator/qml/Main.qml:192
 #, kde-format
@@ -2338,7 +2232,7 @@ msgstr ""
 #, kde-format
 msgctxt "@action:button open existing comic book archive"
 msgid "Open Existing..."
-msgstr "Vorhandene Datei öffnen ..."
+msgstr "Vorhandene Datei öffnen …"
 
 #: creator/qml/WelcomePage.qml:89
 #, kde-format
