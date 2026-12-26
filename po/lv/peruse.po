@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: peruse\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:50+0000\n"
-"PO-Revision-Date: 2026-12-20 13:07+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -404,7 +404,7 @@ msgctxt ""
 "Title of a page which lets you open comics not in your collection by using a "
 "standard touch-friendly dig-down style filesystem browser"
 msgid "Open Comics not in Your Collection"
-msgstr "Atvērt komiksus, kas nav Jūsu kolekcijā"
+msgstr "Atvērt komiksus, kas nav jūsu kolekcijā"
 
 #: app/qml/PeruseContextDrawer.qml:38
 #, kde-format
@@ -503,7 +503,7 @@ msgstr "Mapes"
 #, kde-format
 msgctxt "shown with a throbber when searching for books on the device"
 msgid "Please wait while we find your books..."
-msgstr "Lūdzu, uzgaidiet, kamēr meklējam Jūsu grāmatas..."
+msgstr "Lūdzu, uzgaidiet, kamēr meklējam jūsu grāmatas..."
 
 #: app/qml/PeruseMain.qml:286 creator/qml/Main.qml:246
 #, kde-format
@@ -623,7 +623,7 @@ msgid ""
 "This is unusual, and likely means your internet is down, or the store is."
 msgstr ""
 "Atvainojiet, nav grāmatu.\n"
-"Tas ir neparasti un, visticamāk, nozīmē, ka nedarbojas Jūsu interneta "
+"Tas ir neparasti un, visticamāk, nozīmē, ka nedarbojas jūsu interneta "
 "savienojums vai veikals."
 
 #: app/qml/viewers/cbr.qml:91 creator/qml/BookPage.qml:80
@@ -1696,7 +1696,7 @@ msgstr "Nosaukums"
 #, kde-format
 msgctxt "Default name for new books"
 msgid "Untitled"
-msgstr "Nenosaukta"
+msgstr "Bez nosaukuma"
 
 #: creator/qml/CreateNewBook.qml:74
 #, kde-format
